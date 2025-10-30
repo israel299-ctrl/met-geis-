@@ -1,0 +1,147 @@
+{
+    "name": "Sistema de Cadastro e Acompanhamento de Voluntários - Rede de Apoio",
+    "lists": [
+        {
+            "name": "📦 Backlog",
+            "closed": false
+        },
+        {
+            "name": "📝 A Fazer",
+            "closed": false
+        },
+        {
+            "name": "⚙️ Em Progresso",
+            "closed": false
+        },
+        {
+            "name": "🔍 Em Teste",
+            "closed": false
+        },
+        {
+            "name": "✅ Concluído",
+            "closed": false
+        }
+    ],
+    "cards": [
+        {
+            "name": "US01 - Cadastro de Voluntários",
+            "desc": "Como administrador, quero cadastrar voluntários para manter o controle de todos os participantes da ONG.",
+            "idList": "1",
+            "checklists": [
+                {
+                    "name": "Tarefas",
+                    "items": [
+                        "Criar tela de cadastro de voluntário (Dev 1)",
+                        "Implementar API de cadastro (Dev 2)",
+                        "Conectar formulário ao banco de dados (Dev 2)",
+                        "Testar fluxo de cadastro (QA)"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "US02 - Listagem de Voluntários",
+            "desc": "Como administrador, quero visualizar a lista de voluntários cadastrados para acompanhar suas informações.",
+            "idList": "1",
+            "checklists": [
+                {
+                    "name": "Tarefas",
+                    "items": [
+                        "Criar tela de listagem de voluntários (Dev 1)",
+                        "Implementar consulta ao banco de dados (Dev 2)",
+                        "Testar listagem (QA)"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "US03 - Edição de Dados do Voluntário",
+            "desc": "Como voluntário, quero atualizar meus dados pessoais para manter o cadastro sempre correto.",
+            "idList": "1",
+            "checklists": [
+                {
+                    "name": "Tarefas",
+                    "items": [
+                        "Criar tela de edição de dados (Dev 1)",
+                        "Implementar atualização no backend (Dev 2)",
+                        "Testar edição de dados (QA)"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "US04 - Atribuir Voluntário a Projeto",
+            "desc": "Como administrador, quero atribuir voluntários a projetos específicos para organizar a atuação de cada um.",
+            "idList": "1",
+            "checklists": [
+                {
+                    "name": "Tarefas",
+                    "items": [
+                        "Criar interface para vincular voluntário a projeto (Dev 1)",
+                        "Implementar vínculo no banco de dados (Dev 2)",
+                        "Testar atribuição de voluntário (QA)"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "US05 - Relatórios de Voluntários",
+            "desc": "Como administrador, quero gerar relatórios de voluntários ativos por projeto.",
+            "idList": "1",
+            "checklists": [
+                {
+                    "name": "Tarefas",
+                    "items": [
+                        "Criar módulo de relatórios (Dev 2)",
+                        "Gerar exportação para PDF/Excel (Dev 1)",
+                        "Testar relatórios (QA)"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "US06 - Autenticação Segura",
+            "desc": "O sistema deve possuir autenticação segura (login e senha criptografada).",
+            "idList": "1",
+            "checklists": [
+                {
+                    "name": "Tarefas",
+                    "items": [
+                        "Criar tela de login (Dev 1)",
+                        "Implementar autenticação e criptografia de senha (Dev 2)",
+                        "Testar login e segurança (QA)"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "US07 - Responsividade do Sistema",
+            "desc": "O sistema deve ser acessível em dispositivos móveis (responsivo).",
+            "idList": "1",
+            "checklists": [
+                {
+                    "name": "Tarefas",
+                    "items": [
+                        "Ajustar layout para dispositivos móveis (Dev 1)",
+                        "Testar compatibilidade com diferentes telas (QA)"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "US08 - Logs de Acesso e Atualizações",
+            "desc": "O sistema deve registrar logs de acesso e atualizações de voluntários.",
+            "idList": "1",
+            "checklists": [
+                {
+                    "name": "Tarefas",
+                    "items": [
+                        "Implementar registro de logs (Dev 2)",
+                        "Criar visualização de logs para administrador (Dev 1)",
+                        "Testar geração e leitura de logs (QA)"
+                    ]
+                }
+            ]
+        }
+    ]
+}
